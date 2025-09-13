@@ -1,0 +1,84 @@
+/* --- ESTILOS ESPECÍFICOS PARA EL FORMULARIO --- */
+#contacto {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 3rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Nuevo contenedor para limitar y centrar el formulario */
+.form-container {
+    max-width: 600px; /* Limita el ancho del formulario */
+    margin: 0 auto;  /* Centra el contenedor horizontalmente */
+    padding: 0 1rem; /* Añade un poco de espacio en los lados para móviles */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #6b46c1;
+    font-size: 1.1rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Para que el padding no afecte el ancho total */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto de enfoque (animación) */
+input:focus,
+textarea:focus {
+    border-color: #6b46c1;
+    outline: none;
+    box-shadow: 0 0 8px rgba(107, 70, 193, 0.4);
+}
+
+/* Estilo para el botón de enviar */
+button[type="submit"] {
+    background: #6b46c1;
+    color: #fff;
+    border: none;
+    padding: 1rem 2.5rem;
+    cursor: pointer;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+button[type="submit"]:hover {
+    background: #4c1d95;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Media Query para el formulario en móviles */
+@media (max-width: 480px) {
+    #contacto {
+        padding: 1.5rem;
+    }
+
+    button[type="submit"] {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+    }
+}

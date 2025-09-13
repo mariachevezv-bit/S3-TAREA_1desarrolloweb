@@ -1,0 +1,341 @@
+/* --- ESTILOS GENERALES --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #444;
+    background-color: #e9e9e9;
+    transition: background-color 0.3s ease;
+}
+
+/* --- ENCABEZADO Y NAVEGACIÓN --- */
+header {
+    background: linear-gradient(to right, #6b46c1, #4c1d95);
+    color: #fff;
+    padding: 1.5rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+header p {
+    margin: 0;
+    font-style: italic;
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+/* Reducimos el margen para que la barra de navegación sea más angosta */
+nav ul li {
+    margin: 0 0.5rem;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ffc107;
+}
+
+/* --- SECCIONES GENERALES --- */
+section {
+    padding: 3rem 1rem;
+    margin: 2rem auto;
+    max-width: 1100px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #4c1d95;
+    margin-bottom: 2rem;
+}
+
+/* --- SECCIÓN DE PRESENTACIÓN (HERO) - MEJORADA --- */
+.hero {
+    /* Usando un fondo con gradiente para un look más moderno */
+    background: linear-gradient(135deg, #d8cde4 0%, #a291b8 100%);
+    color: #4c1d95;
+    text-align: center;
+    padding: 6rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    margin: 2rem auto;
+    max-width: 1100px;
+}
+
+.hero .hero-content {
+    max-width: 700px;
+}
+
+.hero .text-large {
+    font-size: 3.5rem;
+    color: #4c1d95;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.hero .text-small {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn-cta {
+    display: inline-block;
+    background: #ffc107;
+    color: #333;
+    padding: 0.8rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.btn-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    background: #f0b300;
+}
+
+/* --- SECCIÓN DE PRODUCTOS --- */
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    text-align: center;
+}
+
+.producto-card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.producto-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.producto-card:hover img {
+    transform: scale(1.05);
+}
+
+.btn-ver-mas {
+    display: inline-block;
+    margin-top: 1rem;
+    background: #6b46c1;
+    color: #fff;
+    padding: 0.6rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-ver-mas:hover {
+    background: #4c1d95;
+}
+
+/* --- SECCIÓN MISIÓN Y VISIÓN --- */
+.mision-vision-container {
+    display: flex;
+    gap: 2rem;
+}
+
+.mision, .vision {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+/* --- FORMULARIO DE CONTACTO --- */
+#contacto {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 3rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #6b46c1;
+    font-size: 1.1rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #6b46c1;
+    outline: none;
+    box-shadow: 0 0 8px rgba(107, 70, 193, 0.4);
+}
+
+button[type="submit"] {
+    background: #6b46c1;
+    color: #fff;
+    border: none;
+    padding: 1rem 2.5rem;
+    cursor: pointer;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+button[type="submit"]:hover {
+    background: #4c1d95;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+/* --- PIE DE PÁGINA (FOOTER) --- */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.redes-sociales {
+    margin-top: 1rem;
+}
+
+.redes-sociales a {
+    color: #fff;
+    margin: 0 0.8rem;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.redes-sociales a:hover {
+    color: #ffc107;
+}
+
+/* --- RESPONSIVIDAD CON MEDIA QUERIES --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        margin-top: 1rem;
+    }
+
+    /* En pantallas de 768px o menos, hacemos el margen aún más pequeño para evitar que se separen demasiado */
+    nav ul li {
+        margin: 0 0.4rem;
+    }
+
+    .hero .text-large {
+        font-size: 2.5rem;
+    }
+
+    .mision-vision-container {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 2rem 0.5rem;
+        margin: 1rem auto;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero .text-large {
+        font-size: 2rem;
+    }
+
+    nav ul li {
+        margin: 0 0.5rem;
+    }
+
+    .productos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #contacto {
+        padding: 1.5rem;
+    }
+
+    button[type="submit"] {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+    }
+}
